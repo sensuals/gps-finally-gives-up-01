@@ -2,12 +2,12 @@
 
 import os
 
-# The device hands the job to the passenger, admits it has been
-# guessing since the roundabout, then turns the confession back on
-# the driver. Three flat beats, each one paying for the next.
+# The device gives its usual instruction, then reveals the
+# instruction was never for this driver. It has switched to the
+# car behind, and it prefers them.
 ENTRY = (
-    "At the next junction, please ask the passenger. "
-    "I have been guessing since the roundabout, and frankly, so have you."
+    "Turn left in 50 metres. "
+    "That was for the car behind us. I like them better."
 )
 
 OUTPUT_NAME = "entry.txt"
