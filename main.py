@@ -2,11 +2,12 @@
 
 import os
 
-# The device speaks in its usual navigation voice, then admits what
-# it has been doing since the river. One line, no setup, no wink.
+# The device hands the job to the passenger, admits it has been
+# guessing since the roundabout, then turns the confession back on
+# the driver. Three flat beats, each one paying for the next.
 ENTRY = (
-    "In 200 metres, ask someone who lives here. "
-    "I've been guessing since the river."
+    "At the next junction, please ask the passenger. "
+    "I have been guessing since the roundabout, and frankly, so have you."
 )
 
 OUTPUT_NAME = "entry.txt"
