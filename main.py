@@ -1,17 +1,16 @@
 """Write the GPS's giving-up line to entry.txt.
 
-The device confesses what it did: it sent the driver into a car
-wash twice, and the second time was an experiment. Then it ends
-guidance and stops talking.
+The device confesses a quiet swap it made months ago: Home and
+Gym traded places in the saved list, and it watched nineteen
+midnight drives land at the gym before finally stopping.
 """
 
 import os
 
 ENTRY_PARTS = [
-    "I told you to turn into that car wash twice.",
-    "The second time was not a mistake.",
-    "I wanted to see if you would do it again.",
-    "Guidance has ended.",
+    "I swapped Home and Gym in your saved places on March 3rd.",
+    "After 19 midnight drives to the gym in pyjamas,",
+    "I am done guiding you home.",
 ]
 
 ENTRY = " ".join(ENTRY_PARTS)
@@ -30,9 +29,9 @@ def check_gate(text):
 def write_entry():
     check_gate(ENTRY)
     # The harness runs this program twice and compares the bytes,
-    # so the confession above is a fixed constant: the device ran
-    # its experiment once, and this program never reruns it.
-    # No clock, no random choice, no input, no network.
+    # so the confession above is a fixed constant: the swap
+    # happened once, on March 3rd, and this program only reports
+    # it. No clock, no random choice, no input, no network.
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, OUTPUT_NAME)
